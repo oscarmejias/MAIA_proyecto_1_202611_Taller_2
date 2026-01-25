@@ -21,12 +21,13 @@ app.config.suppress_callback_exceptions = True
 
 # Load data from csv
 def load_data(path='datos_energia.csv'):
-    df = pd.read_csv(path)
+        
+    dataframe_ = pd.read_csv(path)
 
-    df['time'] = pd.to_datetime(df['time'])
-    df = df.set_index('time')
+    dataframe_['time'] = pd.to_datetime(dataframe_['time'])
+    dataframe_ = dataframe_.set_index('time')
 
-    return df
+    return dataframe_
  
     
 
